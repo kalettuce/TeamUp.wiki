@@ -1,4 +1,1 @@
-
-***
-
 Team Up App Documentation
