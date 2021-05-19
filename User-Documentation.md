@@ -27,7 +27,7 @@ Read each project description, and if one interests you, click on the project ca
 To create a project, press the _POST A PROJECT_ button on the home page. If you aren’t already logged in, the site will prompt you to log in. If you’re logged in, you can fill out the project details form and press _CREATE_ when you’re done. Afterward, you will be presented with the project details page of your new post. The project will also appear in the Find Projects page of the app for others to discover and join.
 
 ### Joining a project (WORK IN-PROGRESS)
-Follow the instructions in **Browsing Projects** to find a project that you want to join. Next, press on the project listing. You can join that project by pressing on the _JOIN PROJECT_ button on the project’s details page.
+Follow the instructions in the **Browsing Projects** section above to find a project that you want to join. Next, press on the project listing. You can join that project by pressing on the _JOIN PROJECT_ button on the project’s details page.
 
 ### Viewing user profiles (WORK IN-PROGRESS)
 To view your profile, press on your email at the right side of the navigation bar.
